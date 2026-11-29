@@ -1,0 +1,417 @@
+{
+  "id": "b9ba505c-ef7b-47c3-a3ac-58f0e315c33f",
+  "version": "2.0",
+  "name": "Auto testing website",
+  "url": "https://likeangel.com.ua",
+  "tests": [{
+    "id": "73564b0d-5cd5-4351-81e9-d18207711035",
+    "name": "Login/Logout",
+    "commands": [{
+      "id": "9ac835d3-7246-4041-ba05-0b95ca7576ba",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cc7fd485-ad74-4891-b7e7-c6399b0f3be9",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x926",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "17398d77-832d-4d58-99f4-857495c71777",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "xpath=/html/body/div[2]/header/div/div/div/div/div[3]/div[2]/a/span",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dd006afa-b874-4645-9935-182e80635763",
+      "comment": "",
+      "command": "click",
+      "target": "css=.login-side-opener > a",
+      "targets": [
+        ["css=.login-side-opener > a", "css:finder"],
+        ["xpath=//a[contains(@href, 'https://likeangel.com.ua/my-account/')]", "xpath:href"],
+        ["xpath=//div[3]/div[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "884effee-1cc8-4227-93f8-08a2f4dc1432",
+      "comment": "",
+      "command": "store",
+      "target": "yankovskayaele",
+      "targets": [],
+      "value": "username"
+    }, {
+      "id": "e7778607-4b89-4af0-acf8-25123f9b4b96",
+      "comment": "",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "128fa4e7-4f73-4867-835a-b8291d860c56",
+      "comment": "",
+      "command": "click",
+      "target": "id=username",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f54a5b1b-9191-427e-8079-471e76eaa8a9",
+      "comment": "",
+      "command": "executeScript",
+      "target": "document.activeElement.value = ${username};",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c59638d9-da9b-451d-add9-512405a30cf3",
+      "comment": "",
+      "command": "store",
+      "target": "Qwerty987",
+      "targets": [],
+      "value": "password"
+    }, {
+      "id": "06d4e5eb-8703-4ef6-acbf-2adbd3c32d40",
+      "comment": "",
+      "command": "click",
+      "target": "id=password",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d5d17c80-2377-4b45-8fc4-c417c9c3aed0",
+      "comment": "",
+      "command": "executeScript",
+      "target": "document.activeElement.value = ${password};",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7d397f64-1983-4aab-b5cd-1edd2ebc50af",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.woocommerce-form-login__submit",
+      "targets": [],
+      "value": "Увійти"
+    }, {
+      "id": "f90f0661-f7aa-430a-b7b1-a1b6cbd4403c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.woocommerce-form-login__submit",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "98637651-2525-4c03-ad97-5f012b77485d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-my-acc-customer-logout > a:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9248559a-e9c2-42d8-90a4-c1beda4735d0",
+      "comment": "",
+      "command": "assertElementNotPresent",
+      "target": "css=.wd-my-acc-customer-logout > a:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "319d3317-ead0-40d3-b524-df4e625744b9",
+    "name": "Search icon",
+    "commands": [{
+      "id": "0defbc96-ffb7-4dd7-a244-61b87c3eb9e5",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "74cf8ebe-7938-4508-9b17-c38b33b97262",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x926",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "700ba722-daab-4988-a5d3-ae157a3916da",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.wd-header-search > a:nth-child(1) > span:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2e56aaa4-94b2-461c-b680-38f10c90a2bb",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-header-search .wd-tools-icon",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f00b3d97-86ab-4f2a-8b5b-9b200b754058",
+      "comment": "",
+      "command": "store",
+      "target": "светр",
+      "targets": [],
+      "value": "productName"
+    }, {
+      "id": "ec0b1519-2419-4767-b7e6-9476803ad2ec",
+      "comment": "",
+      "command": "executeScript",
+      "target": "document.querySelector('input[name=\"s\"]').value = ${productName};",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fae36694-f0b3-4e43-8ca4-b73d0374b3d7",
+      "comment": "",
+      "command": "executeScript",
+      "target": "document.querySelector('input[name=\"s\"]').form.requestSubmit();",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b6e0cb5d-22c8-4af9-8215-e589248c3a5a",
+      "comment": "",
+      "command": "verifyNotText",
+      "target": "css=.search-results",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cef96ca3-39b1-4f78-9a70-a9c7a843d99e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-product:nth-child(1) .wd-product-img-link > .attachment-woocommerce_thumbnail",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1b67d7b-ecb5-407b-8bbd-1c58106daa38",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.meta-label",
+      "targets": [],
+      "value": "Артикул:"
+    }, {
+      "id": "f5910d99-05b8-4e89-9966-fbca11040864",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.sku",
+      "targets": [],
+      "value": "00403"
+    }]
+  }, {
+    "id": "232c6bc4-54d5-43d9-8d25-56577d18ed81",
+    "name": "Click all links Покупцям section ",
+    "commands": [{
+      "id": "2b70383e-d4f8-4f38-83d0-426d38ec78b8",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "11d1d570-c9e5-4387-8c93-9da76a6079f2",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x926",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "772e9bac-d040-4a34-a740-1633d7ed40ec",
+      "comment": "",
+      "command": "executeScript",
+      "target": "window.scrollTo(0, document.body.scrollHeight);",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "15d33fc0-b1d0-4b21-9818-c847b36a1ae3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-930305df > a:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b012d189-1e0d-4f38-ab66-6355caea1f98",
+      "comment": "",
+      "command": "assertText",
+      "target": "xpath=/html/body/div[2]/div/main/div/article/div/div[2]/h4",
+      "targets": [],
+      "value": "Like Angel"
+    }, {
+      "id": "bc0c1884-e1c1-4808-a9dd-86af60436de4",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Доставка та оплата",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e8219e9c-d496-4f3e-9f32-2874b29794e7",
+      "comment": "",
+      "command": "executeScript",
+      "target": "window.scrollTo(0, document.body.scrollHeight);",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "85de0d5b-6676-435e-94f5-6904fb0c3c73",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-7c1a3a73 > a:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a625bb64-6603-4296-aaf3-5835d838dddc",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Оферта",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "00e845fc-dc1a-4afb-b0fd-f42accea53d3",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Особистий кабінет",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e110a10e-40c5-422a-a98e-fc342b2a75eb",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "xpath=/html/body/div[2]/div/main/div/div/div[3]/div[1]/div[2]/div/nav/ul/li[2]/a",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "250eb770-c043-45aa-ab27-bd28d4a950bc",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Політика конфіденційності",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "d3eb13e4-7c83-43cb-a18d-7a856b92eca0",
+    "name": "Add to wishlist",
+    "commands": [{
+      "id": "714827e3-c8ce-4351-8a11-768dad89ef42",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cde5e32d-0d3a-41a3-a55a-8d3e79c3d48c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x926",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e8ab5383-5747-4823-bd59-5f4c7fca16f8",
+      "comment": "",
+      "command": "click",
+      "target": "css=#menu-item-51303 > .woodmart-nav-link",
+      "targets": [
+        ["css=#menu-item-51303 > .woodmart-nav-link", "css:finder"],
+        ["xpath=//li[@id='menu-item-51303']/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://likeangel.com.ua/novynky/')]", "xpath:href"],
+        ["xpath=//nav/ul/li[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a46f9f3e-d01d-4607-b2be-84ca26013ec8",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div.wd-product:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1) > img:nth-child(1)",
+      "targets": [
+        ["linkText=Додати до списку бажань", "linkText"],
+        ["css=.wd-wishlist-btn:nth-child(5) > .wd-tooltip", "css:finder"],
+        ["xpath=//main[@id='main-content']/div/div[2]/div[2]/div[3]/div[2]/div[2]/div/div/div[3]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, 'https://likeangel.com.ua/wishlist/')])[6]", "xpath:href"],
+        ["xpath=//div[2]/div/div/div[3]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c7e64a47-2c48-45ea-b456-5451832d0681",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-tooltip-inited > .wd-action-icon",
+      "targets": [
+        ["css=.wd-tooltip-inited > .wd-action-icon", "css:finder"],
+        ["xpath=//main[@id='main-content']/div/div[2]/div[2]/div[3]/div[2]/div[2]/div/div/div[3]/a/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div[3]/a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "26238749-d414-4f19-a3ac-5ae8e56a488c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "xpath=/html/body/div[2]/div/main/div/div[2]/div[2]/div[3]/div[2]/div[7]/div/div[1]/a/img",
+      "targets": [
+        ["css=.wd-tooltip-inited > .wd-action-icon", "css:finder"],
+        ["xpath=//main[@id='main-content']/div/div[2]/div[2]/div[3]/div[2]/div[2]/div/div/div[3]/a/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div[3]/a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b8b7b9eb-25d9-4f4c-aab0-8234f34d1a64",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wd-wishlist-btn:nth-child(3) > .wd-tooltip-inited > .wd-action-icon",
+      "targets": [
+        ["css=.wd-wishlist-btn:nth-child(3) > .wd-tooltip-inited > .wd-action-icon", "css:finder"],
+        ["xpath=//main[@id='main-content']/div/div[2]/div[2]/div[3]/div[2]/div[7]/div/div/div[2]/a/span", "xpath:idRelative"],
+        ["xpath=//div[7]/div/div/div[2]/a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2105e46b-0ff7-4acb-9381-109af3059cc1",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=div.wd-header-wishlist:nth-child(3) > a:nth-child(1) > span:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "286c5cad-3ffd-48c3-8573-a1fa1210f325",
+      "comment": "",
+      "command": "click",
+      "target": "css=div.wd-header-wishlist:nth-child(3) > a:nth-child(1) > span:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "90f0611e-44a2-4cd3-9e47-2bc06b2b644a",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=div.wd-product:nth-child(1) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1) > img:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f079d975-ab19-43f7-8889-43895fda88b0",
+      "comment": "",
+      "command": "assertText",
+      "target": "xpath=/html/body/div[2]/div/main/div/div/div[3]/div[2]/div/div/div[3]/div/div[1]/div/div[3]/h3/a",
+      "targets": [],
+      "value": "Топ з екошкіри шоколад "
+    }, {
+      "id": "ef2a24b6-6a91-478b-95e6-91d07eae10d5",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=div.wd-product:nth-child(2) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1) > img:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ab1dfc88-204c-452f-a8f2-dbde82f59cd2",
+      "comment": "",
+      "command": "assertText",
+      "target": "xpath=/html/body/div[2]/div/main/div/div/div[3]/div[2]/div/div/div[3]/div/div[2]/div/div[3]/h3/a",
+      "targets": [],
+      "value": "Лонгслів з мережива кремовий "
+    }]
+  }],
+  "suites": [{
+    "id": "4ee1893c-444b-481b-af12-14e418973e07",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["73564b0d-5cd5-4351-81e9-d18207711035"]
+  }],
+  "urls": ["https://likeangel.com.ua/"],
+  "plugins": []
+}
